@@ -4,13 +4,13 @@ A compilation of React Native examples for the course DCIT 26 - Application Deve
 
 ## Snacks
 
-- https://snack.expo.io/@rjpoblete/lab1
-- https://snack.expo.io/@rjpoblete/lab2
-- https://snack.expo.io/@rjpoblete/lab3
-- https://snack.expo.io/@rjpoblete/lab4
-- https://snack.expo.io/@rjpoblete/lab5
-- https://snack.expo.io/@rjpoblete/lab6
-- https://snack.expo.io/@rjpoblete/lab7
+- https://snack.expo.io/@rjpoblete/Poblete_lab1
+- https://snack.expo.io/@rjpoblete/Poblete_lab2
+- https://snack.expo.io/@rjpoblete/Poblete_lab3
+- https://snack.expo.io/@rjpoblete/Poblete_lab4
+- https://snack.expo.io/@rjpoblete/Poblete_lab5
+- https://snack.expo.io/@rjpoblete/Poblete_lab6
+- https://snack.expo.io/@rjpoblete/Poblete_lab7
 
 ## Members (BSCS 3-4)
 
